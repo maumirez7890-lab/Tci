@@ -1,0 +1,63 @@
+{
+  "geode": ">=v4.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "timeless.click-indicator",
+  "name": "Tci",
+  "version": "v0.4.0",
+  "developer": "TIMELESS",
+  "description": "Timeless Click Indicator: prototipo inicial con ajustes de HUD.",
+  "settings": {
+    "indicator-enabled": {
+      "name": "Mostrar indicador",
+      "description": "Activa o desactiva el panel lateral de TCI.",
+      "type": "bool",
+      "default": true
+    },
+    "indicator-size": {
+      "name": "Tamaño del indicador",
+      "description": "Ajusta el tamaño del panel lateral.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.5,
+      "max": 1.5,
+      "control": {
+        "slider": true
+      }
+    },
+    "indicator-opacity": {
+      "name": "Transparencia del indicador",
+      "description": "Ajusta la opacidad del panel.",
+      "type": "float",
+      "default": 0.75,
+      "min": 0.2,
+      "max": 1.0,
+      "control": {
+        "slider": true
+      }
+    },
+    "indicator-x": {
+      "name": "Posición horizontal",
+      "description": "Desplaza el indicador horizontalmente.",
+      "type": "float",
+      "default": 0.0,
+      "min": -120.0,
+      "max": 120.0,
+      "control": {
+        "slider": true
+      }
+    },
+    "indicator-y": {
+      "name": "Posición vertical",
+      "description": "Desplaza el indicador verticalmente.",
+      "type": "float",
+      "default": 0.0,
+      "min": -180.0,
+      "max": 180.0,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
